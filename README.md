@@ -392,6 +392,7 @@
 - **GAMA Platform** — Classical spatial ABM platform with LLM MCP plugin. [[Code](https://github.com/gama-platform/gama)]
 - **AgentTorch** — Differentiable ABM for gradient-based population optimization. [[Code](http://github.com/AgentTorch/AgentTorch)]
 - **YSocial** — Social media digital twin platform. [[Paper](https://arxiv.org/abs/2408.00818)] [[Code](https://ysocialtwin.github.io/)]
+- **Synthetic Research Index** — Public registry of synthetic research and persona-simulation tools with six source-linked evidence checks, a reviewed research feed and an open benchmark protocol (OSRB-001). Founded and funded by Minds (disclosed). [[Website](https://syntheticresearchindex.org)]
 
 ---
 
