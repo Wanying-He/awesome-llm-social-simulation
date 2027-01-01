@@ -331,6 +331,10 @@
 
 ### Alignment × Social Simulation
 
+- **[2025.09] Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations** `[application]` `[alignment]`  
+  Wang, Lucas, Becerik-Gerber, Ustun (USC). *EMNLP 2025*. [[Paper](https://arxiv.org/abs/2509.16457)] [[Code](https://github.com/HATS-ICT/PersonaEvolve)]  
+  > Treats the gap between LLM agents and real people as distribution matching. An LLM optimizer iteratively rewrites agent personas until crowd behavior in an active shooter simulation matches expert expectations.
+
 - **[2024] Training Socially Aligned Language Models on Simulated Social Interactions** `[application]` `[alignment]`  
   Liu, Yang, Zhang et al. *ICLR 2024*. [[Paper](https://openreview.net/forum?id=NddKiWtdUm)]  
   > Feedback loop: use social simulation to generate training data for better-aligned LLMs.
